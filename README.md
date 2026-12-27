@@ -1,19 +1,31 @@
-# Slimme Startup door Overname: opvolgingstool (testversie 0.1)
+# Slimme Startup door Overname: persoonlijke ruimte (versie 0.2)
 
-## Online zetten
+## Bijwerken van 0.1 naar 0.2
 
-1. **GitHub:** maak een nieuwe, private repository, bijvoorbeeld `slimme-startup-tool`. Pak de zip uit, kies *uploading an existing file* en sleep de volledige inhoud van de map erin (niet de map zelf). Klik op *Commit changes*.
-2. **Vercel:** *Add New > Project*, kies de repository en klik op *Deploy*. De tool toont daarna dat de database nog niet gekoppeld is. Dat klopt.
-3. **Database:** open in het project *Storage*, maak een database aan en kies *Neon* (Postgres). Kies regio *Frankfurt* en het gratis plan. Zet *Auth* uit. Koppel de database aan dit project zonder eigen voorvoegsel, zodat de variabele `DATABASE_URL` heet.
-4. **Wachtwoord:** *Settings > Environment Variables*, voeg `ADMIN_PASSWORD` toe met minstens 12 tekens.
-5. **Opnieuw starten:** *Deployments*, de drie puntjes bij de laatste, *Redeploy*, zonder build cache.
-6. **Eerste account:** ga naar `/beheer`, meld je aan, maak een account voor jezelf en open de link in een privévenster.
+1. Upload de volledige inhoud van deze map naar dezelfde GitHub-repository. Bestaande bestanden worden overschreven.
+2. Voeg in Vercel twee variabelen toe (Production en Preview): `BREVO_API_KEY` en `SENDER_EMAIL`.
+3. Start een Redeploy zonder build cache.
 
-De tabellen in de database maakt de tool zelf aan bij het eerste gebruik.
+De database past zich bij het eerste gebruik zelf aan. Scores, deadlines en bedrijven blijven behouden. De kolom met wachtwoorden wordt gewist: klanten melden zich aan met een link per e-mail.
+
+## Variabelen in Vercel
+
+| Naam | Waarvoor |
+|---|---|
+| `DATABASE_URL` | Neon Postgres, automatisch via Storage |
+| `ADMIN_PASSWORD` | Aanmelden op `/beheer`, minstens 12 tekens |
+| `BREVO_API_KEY` | API-sleutel van Brevo, begint met `xkeysib-` |
+| `SENDER_EMAIL` | Afzender van de mails, op een domein dat in Brevo geverifieerd is |
+
+Zonder de Brevo-variabelen werkt alles, maar stuur je de aanmeldlinks uit `/beheer` zelf door.
 
 ## Wat de tool bewaart
 
-E-mailadres, versleuteld wachtwoord, datum van aanmaak en laatste aanmelding, profielkeuzes, en scores, statussen en deadlines per code. Er zijn geen vrije tekstvelden. De eigen inbreng blijft in de browser van de klant.
+E-mailadres, einddatum van de toegang, datum van aanmaak en laatste aanmelding, profielkeuzes, en scores, statussen en deadlines per code. Er zijn geen vrije tekstvelden. De eigen inbreng blijft in de browser van de klant.
+
+## Bestanden voor klanten
+
+In de map `private`: boek, werkboek (Word en PDF), mappenstructuur en targetwerkboek. Vervang een bestand door een nieuwe versie met dezelfde naam. Ze zijn alleen te downloaden met een geldige toegang. Hou de repository daarom privé.
 
 ## Aanpassen
 
@@ -21,3 +33,4 @@ E-mailadres, versleuteld wachtwoord, datum van aanmaak en laatste aanmelding, pr
 - Fasen en profielvragen: `lib/lijsten.js`
 - Criteria en gewichten van de targetscore: `lib/targetscore.js`
 - Kleuren: bovenaan `app/globals.css`
+- Verkoper, contactgegevens en prijs: `lib/bedrijf.js`

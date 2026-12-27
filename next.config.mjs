@@ -7,6 +7,8 @@ const headers = [
 ];
 export default {
   poweredByHeader: false,
+  // De bestanden voor klanten staan buiten /public en gaan alleen via de downloadroute naar buiten.
+  outputFileTracingIncludes: { '/api/download': ['./private/**'] },
   serverExternalPackages: ['pg'],
   async headers() { return [{ source: '/:path*', headers }]; },
 };
