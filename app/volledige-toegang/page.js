@@ -1,0 +1,8 @@
+import Site from '@/components/Site';
+import Link from 'next/link';
+import Aanbod from '@/components/Aanbod';
+import { PRIJS, bedrag } from '@/lib/bedrijf';
+const DEEL = [['Het werkboek', '175 bladzijden met een werkblad bij elk van de 140 werkpunten. In Word om in te vullen, en als pdf om af te drukken.'], ['Je persoonlijke ruimte', 'Je ziet je voortgang per fase, wat nu aan de beurt is en welke deadlines eraan komen. Ook op je gsm.'], ['De targetscore', 'Je geeft elk bedrijf punten op 35 criteria en ziet meteen welk bedrijf bovenaan staat. Een nul op een cheatcode of Gouden Regel zet de hele score op nul.'], ['Je dossier op orde', 'Een mappenstructuur met codelijst en een apart targetwerkboek per bedrijf. Alles blijft op je eigen computer.']];
+export const metadata = { title: 'Volledige toegang', description: 'Werkboek, mappenstructuur en online opvolging van je overname. Eenmalig €250 incl. btw, 12 maanden toegang.', alternates: { canonical: '/volledige-toegang' } };
+export default function Pagina() { return (<Site pad="/volledige-toegang"><section className="kopstuk"><div className="vol"><h1>Van het boek naar je eigen overname</h1><p className="lood">Het boek vertelt hoe het moet. Met volledige toegang doe je het, stap voor stap. Eenmalig {bedrag(PRIJS.cent)} incl. btw, {PRIJS.maanden} maanden toegang.</p><Link className="knop groot" href="/bestellen">Koop toegang</Link></div></section>
+  <section className="blokje"><div className="vol delen">{DEEL.map(([t, u]) => <div key={t}><h2>{t}</h2><p>{u}</p></div>)}</div></section><section className="blokje kort"><div className="vol"><h2>Gratis en volledig naast elkaar</h2><Aanbod /></div></section></Site>); }

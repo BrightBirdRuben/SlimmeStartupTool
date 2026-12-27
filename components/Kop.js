@@ -4,10 +4,10 @@ import { usePathname } from 'next/navigation';
 import { stuur } from '@/lib/stuur';
 export default function Kop() {
   const p = usePathname();
-  const items = [['/', 'Route', p === '/' || p.startsWith('/fase')], ['/bedrijven', 'Bedrijven', p.startsWith('/bedrijven')], ['/profiel', 'Profiel', p === '/profiel']];
+  const items = [['/mijn-ruimte', 'Mijn ruimte', p === '/mijn-ruimte' || p.startsWith('/fase')], ['/bedrijven', 'Bedrijven', p.startsWith('/bedrijven')], ['/profiel', 'Profiel', p === '/profiel']];
   return (
     <header className="kop"><div className="vol">
-      <Link href="/" className="merk"><img src="/logo.png" alt="" /><div>Slimme Startup door Overname<span>Master M&amp;A</span></div></Link>
+      <Link href="/mijn-ruimte" className="merk"><img src="/logo.png" alt="" /><div>Slimme Startup door Overname<span>door Master M&amp;A</span></div></Link>
       <nav aria-label="Hoofdmenu">
         {items.map(([h, t, a]) => <Link key={h} href={h} aria-current={a ? 'page' : undefined}>{t}</Link>)}
         <button onClick={async () => { await stuur('logout'); window.location.href = '/login'; }}>Afmelden</button>

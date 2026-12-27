@@ -1,9 +1,9 @@
-# Slimme Startup door Overname: persoonlijke ruimte (versie 0.2)
+# slimmestartup.be: website en persoonlijke ruimte (versie 0.3)
 
-## Bijwerken van 0.1 naar 0.2
+## Online zetten (vanaf 0.1 of 0.2)
 
 1. Upload de volledige inhoud van deze map naar dezelfde GitHub-repository. Bestaande bestanden worden overschreven.
-2. Voeg in Vercel twee variabelen toe (Production en Preview): `BREVO_API_KEY` en `SENDER_EMAIL`.
+2. Voeg in Vercel deze variabelen toe, als ze er nog niet staan (Production en Preview): `BREVO_API_KEY` en `SENDER_EMAIL`.
 3. Start een Redeploy zonder build cache.
 
 De database past zich bij het eerste gebruik zelf aan. Scores, deadlines en bedrijven blijven behouden. De kolom met wachtwoorden wordt gewist: klanten melden zich aan met een link per e-mail.
@@ -16,12 +16,21 @@ De database past zich bij het eerste gebruik zelf aan. Scores, deadlines en bedr
 | `ADMIN_PASSWORD` | Aanmelden op `/beheer`, minstens 12 tekens |
 | `BREVO_API_KEY` | API-sleutel van Brevo, begint met `xkeysib-` |
 | `SENDER_EMAIL` | Afzender van de mails, op een domein dat in Brevo geverifieerd is |
+| `NOTIFY_EMAIL` | Optioneel: waar bestellingen en vragen aankomen. Standaard deruyck@masterma.be |
+| `BREVO_BOOK_LIST_ID`, `BREVO_NEWSLETTER_LIST_ID`, `BREVO_CUSTOMER_LIST_ID` | Optioneel: nummers van je lijsten in Brevo |
+| `MOLLIE_API_KEY` | Later. Zodra ze er staat, betaalt de klant online en krijgt hij automatisch toegang |
 
-Zonder de Brevo-variabelen werkt alles, maar stuur je de aanmeldlinks uit `/beheer` zelf door.
+Zonder Brevo werken de formulieren niet. Zonder Mollie krijg je een mail per bestelling en geef je zelf toegang in `/beheer`.
+
+## Pagina's
+
+Openbaar: `/`, `/zo-werkt-het`, `/koperscan`, `/gratis-boek`, `/volledige-toegang`, `/bestellen`, `/over-ruben`, `/contact`, `/voorwaarden`, `/privacy`, `/herroepen`.
+Achter de aanmelding: `/mijn-ruimte`, `/fase`, `/bedrijven`, `/profiel`. Alleen voor jou: `/beheer`.
+
 
 ## Wat de tool bewaart
 
-E-mailadres, einddatum van de toegang, datum van aanmaak en laatste aanmelding, profielkeuzes, en scores, statussen en deadlines per code. Er zijn geen vrije tekstvelden. De eigen inbreng blijft in de browser van de klant.
+Boekaanvragen (30 dagen), bestellingen met factuurgegevens, e-mailadres, einddatum van de toegang, datum van aanmaak en laatste aanmelding, profielkeuzes, en scores, statussen en deadlines per code. Er zijn geen vrije tekstvelden. De eigen inbreng blijft in de browser van de klant.
 
 ## Bestanden voor klanten
 
@@ -32,5 +41,7 @@ In de map `private`: boek, werkboek (Word en PDF), mappenstructuur en targetwerk
 - Werkpunten: `data/werkpunten.json`. Verander een nummer (`id`) nooit als er al klanten zijn.
 - Fasen en profielvragen: `lib/lijsten.js`
 - Criteria en gewichten van de targetscore: `lib/targetscore.js`
+- Teksten van de website: `app/<pagina>/page.js` en `lib/site.js`
+- Vragen van de koperscan: `data/koperscan.json`
 - Kleuren: bovenaan `app/globals.css`
 - Verkoper, contactgegevens en prijs: `lib/bedrijf.js`

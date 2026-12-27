@@ -175,3 +175,41 @@ legend { padding:0; }
 .tak ol { grid-template-columns:repeat(5,minmax(0,1fr)); }
 form + .fout, form + .let, .fout + .let { margin-top:16px; }
 @media (max-width:600px) { .tak .halte strong, .vijf .halte strong { font-size:.75rem; letter-spacing:-.01em; } .halte a { padding-right:2px; } }
+/* Versie 0.2: persoonlijke ruimte, met de kleuren van de boekomslag */
+:root { --blauw:#42c5f1; --munt:#93f2e2; }
+.route h3 { padding:0 28px 18px; }
+.held { background:var(--inkt); color:#fff; border-top:1px solid #2a5557; }
+.held .vol { display:grid; grid-template-columns:auto minmax(0,1fr) minmax(240px,300px); gap:40px; align-items:center; padding-top:40px; padding-bottom:44px; }
+.held h1 { font-size:2.1rem; } .held p { color:#cfe8e6; margin-top:10px; } .held .rij { margin-top:20px; }
+.ring { width:176px; height:176px; border-radius:50%; display:grid; place-items:center; background:conic-gradient(var(--turkoois) calc(var(--p)*1%), #2a5557 0); }
+.ring span { width:136px; height:136px; border-radius:50%; background:var(--inkt); display:grid; place-content:center; text-align:center; font-size:.875rem; color:#cfe8e6; }
+.ring b { display:block; font-size:2.4rem; line-height:1.1; color:#fff; font-weight:650; font-variant-numeric:tabular-nums; }
+.knop.licht { background:var(--turkoois); border-color:var(--turkoois); color:var(--inkt); text-align:left; } .knop.licht:hover { background:var(--munt); }
+.held :focus-visible { outline-color:#fff; }
+.balk + .balk { margin-top:16px; } .balk > div:first-child { display:flex; justify-content:space-between; gap:12px; font-size:.9375rem; } .balk span { color:#cfe8e6; white-space:nowrap; }
+.spoor { height:12px; background:#2a5557; margin-top:6px; } .spoor i { display:block; height:100%; }
+i.blauw { background:var(--blauw); } i.turkoois { background:var(--turkoois); } i.munt { background:var(--munt); }
+h2.eerste { font-size:1.6rem; } .let + h2.eerste { margin-top:36px; }
+.boekvak { display:grid; grid-template-columns:200px minmax(0,1fr); gap:36px; align-items:start; border-top:6px solid var(--turkoois); padding-top:32px; }
+.boekvak img { width:100%; height:auto; border:1px solid var(--lijn); }
+.downloads { list-style:none; margin:10px 0 14px; } .downloads li { display:flex; justify-content:space-between; align-items:center; gap:24px; padding:16px 0; border-bottom:1px solid var(--lijn); }
+.downloads p { color:var(--grijs); font-size:.9375rem; max-width:52ch; } .downloads .knop { white-space:nowrap; }
+.tools { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; }
+.tools > * { padding:20px; color:var(--inkt); text-decoration:none; border:1px dashed #9dbdbb; } .tools p { margin-top:6px; font-size:.9375rem; } .tools em { display:block; margin-top:10px; font-style:normal; font-size:.875rem; color:var(--grijs); }
+.tools a { border:0; } .tools a h3 { text-decoration:underline; text-underline-offset:3px; }
+.t-blauw { background:#d3f1fc; } .t-turkoois { background:#c9f3f0; } .t-munt { background:#dcfbf5; }
+.tools a:hover { box-shadow:inset 0 0 0 2px var(--diep); }
+.hulp { border-top:1px solid var(--lijn); padding-top:16px; font-size:.9375rem; color:var(--grijs); } .hulp h3 { color:var(--inkt); margin-bottom:4px; }
+.kaart-smal { width:100%; max-width:380px; display:grid; gap:18px; }
+@media (max-width:900px) {
+  .held .vol { grid-template-columns:auto minmax(0,1fr); gap:24px; } .balken { grid-column:1/-1; }
+  .ring { width:120px; height:120px; } .ring span { width:94px; height:94px; font-size:.75rem; } .ring b { font-size:1.6rem; }
+  .route h3 { padding:0 16px 14px; } .tools { grid-template-columns:1fr 1fr; }
+}
+@media (max-width:600px) {
+  .held .vol { grid-template-columns:1fr; padding-top:28px; padding-bottom:32px; } .held h1 { font-size:1.6rem; }
+  .boekvak { grid-template-columns:1fr; } .boekvak img { width:120px; } .downloads li { flex-direction:column; align-items:flex-start; gap:12px; } .downloads .knop { white-space:normal; }
+  .tools { grid-template-columns:1fr; }
+}
+.downloads .rij { flex-wrap:nowrap; flex:none; }
+@media (max-width:600px) { .stam:not(.vijf) .halte a { padding-right:12px; } }

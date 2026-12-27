@@ -32,8 +32,8 @@ export function ProfielVragen({ start }) {
 export function AccountWeg() {
   const [open, zetOpen] = useState(false); const [fout, zetFout] = useState('');
   if (!open) return <button className="knop weg" onClick={() => zetOpen(true)}>Account verwijderen</button>;
-  return <form style={{ maxWidth: 420, display: 'grid', gap: 14 }} onSubmit={async (e) => { e.preventDefault(); const r = await stuur('account', { wachtwoord: new FormData(e.currentTarget).get('w') }); if (r.ok) { try { localStorage.removeItem(SLEUTEL); } catch {} window.location.href = '/login'; } else zetFout(r.fout); }}>
+  return <form style={{ maxWidth: 420, display: 'grid', gap: 14 }} onSubmit={async (e) => { e.preventDefault(); const r = await stuur('account', { email: new FormData(e.currentTarget).get('email') }); if (r.ok) { try { localStorage.removeItem(SLEUTEL); } catch {} window.location.href = '/login'; } else zetFout(r.fout); }}>
     <p>Je account en al je gegevens verdwijnen meteen. Dit kun je niet ongedaan maken.</p>
-    <label className="veld">Je wachtwoord<input name="w" type="password" autoComplete="current-password" required /></label>{fout && <p className="fout" role="alert">{fout}</p>}
+    <label className="veld">Typ je e-mailadres om te bevestigen<input name="email" type="email" autoComplete="off" required /></label>{fout && <p className="fout" role="alert">{fout}</p>}
     <div className="rij"><button className="knop weg">Ja, verwijder mijn account</button><button type="button" className="knop stil" onClick={() => zetOpen(false)}>Behouden</button></div></form>;
 }

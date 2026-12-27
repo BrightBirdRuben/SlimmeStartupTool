@@ -1,0 +1,328 @@
+{
+ "themas": [
+  {
+   "naam": "Motivatie en gezin",
+   "vragen": [
+    {
+     "id": "2.1",
+     "titel": "Drijfveren scherpstellen",
+     "vraag": "Weet je waarom je een bedrijf wilt, los van het geld?",
+     "opties": [
+      "Nee, het gaat om het inkomen",
+      "Ja, maar niet uitgeschreven",
+      "Ja, op papier en besproken met mijn omgeving"
+     ],
+     "stappen": [
+      "Beantwoord: waar krijg ik energie van, wat wil ik opbouwen, hoe ziet mijn week er dan uit?",
+      "Rangschik je drijfveren en toets elk type bedrijf eraan."
+     ]
+    },
+    {
+     "id": "2.5",
+     "titel": "Steun van partner en gezin verzekeren",
+     "vraag": "Staat je partner of gezin volledig achter dit plan?",
+     "opties": [
+      "Nee, of nog niet besproken",
+      "Ja, maar zonder afspraken",
+      "Ja, met afspraken over tijd en geld"
+     ],
+     "stappen": [
+      "Leg je plan uit en luister naar alle vragen en bezwaren.",
+      "Leg vaste gezinsmomenten en de financiële grens samen vast."
+     ]
+    },
+    {
+     "id": "5.1",
+     "titel": "Offers en grenzen bepalen",
+     "vraag": "Weet je wat je wilt opgeven aan tijd, inkomen en zekerheid, en waar je grens ligt?",
+     "opties": [
+      "Nee",
+      "Ongeveer",
+      "Ja, met grenzen op papier"
+     ],
+     "stappen": [
+      "Noteer per onderwerp wat je wilt opgeven.",
+      "Bepaal per onderwerp de grens en bespreek ze thuis."
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Middelen",
+   "vragen": [
+    {
+     "id": "2.2",
+     "titel": "Eigen middelen in kaart brengen",
+     "vraag": "Weet je precies hoeveel eigen geld je kunt inbrengen?",
+     "opties": [
+      "Nee",
+      "Een schatting",
+      "Ja, met bedragen per bron"
+     ],
+     "stappen": [
+      "Lijst alle bronnen op met het bedrag dat je binnen drie maanden kunt vrijmaken.",
+      "Bepaal je maximum en laat je enige woning buiten de berekening."
+     ]
+    },
+    {
+     "id": "2.3",
+     "titel": "Privébudget en overbruggingstijd berekenen",
+     "vraag": "Weet je hoeveel je gezin per maand nodig heeft en hoelang je zonder inkomen uit het bedrijf kunt?",
+     "opties": [
+      "Nee",
+      "Ongeveer",
+      "Ja, berekend per maand"
+     ],
+     "stappen": [
+      "Zet alle vaste lasten en verplichtingen per maand op een rij.",
+      "Bereken je minimale inkomen en het aantal maanden dat je kunt overbruggen."
+     ]
+    },
+    {
+     "id": "18.1",
+     "titel": "Bank vooraf aftoetsen",
+     "vraag": "Heb je je plan al met een bank besproken, ook zonder concreet bedrijf?",
+     "opties": [
+      "Nee",
+      "Informeel",
+      "Ja, met een voorbeeldprofiel en reactie"
+     ],
+     "stappen": [
+      "Maak een voorbeeldprofiel van het bedrijf dat je zoekt.",
+      "Bespreek het met een bank en noteer wat ze wil zien."
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Expertise",
+   "vragen": [
+    {
+     "id": "5.2",
+     "titel": "Sterktes en beperkingen benoemen",
+     "vraag": "Kun je drie specifieke sterktes en drie beperkingen van jezelf noemen?",
+     "opties": [
+      "Nee",
+      "Ja, maar algemeen",
+      "Ja, specifiek en met voorbeelden"
+     ],
+     "stappen": [
+      "Schrijf ze specifiek op, dus niet 'goed met mensen'.",
+      "Koppel aan elke beperking een persoon, opleiding of aanwerving."
+     ]
+    },
+    {
+     "id": "5.3",
+     "titel": "Expertise laten toetsen door anderen",
+     "vraag": "Heb je aan anderen gevraagd wat jouw unieke toegevoegde waarde is?",
+     "opties": [
+      "Nee",
+      "Aan enkele mensen",
+      "Ja, minstens tien anonieme antwoorden"
+     ],
+     "stappen": [
+      "Maak een korte online bevraging en stuur ze naar kennissen, collega's en klanten.",
+      "Vat de antwoorden samen tot één kernexpertise en leg die naast je eigen beeld."
+     ]
+    },
+    {
+     "id": "5.5",
+     "titel": "Klaar zijn om te verkopen",
+     "vraag": "Durf je zelf klanten en eigenaars te benaderen en om te gaan met een nee?",
+     "opties": [
+      "Nee",
+      "Met moeite",
+      "Ja, ik doe het regelmatig"
+     ],
+     "stappen": [
+      "Oefen je pitch bij vijf mensen.",
+      "Doe minstens drie echte gesprekken met bedrijfseigenaars."
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Zoekprofiel",
+   "vragen": [
+    {
+     "id": "4.2",
+     "titel": "Sector en bedrijfstype kiezen",
+     "vraag": "Weet je in welke sector(en) en welk type bedrijf je zoekt?",
+     "opties": [
+      "Nee, de sector maakt niet uit",
+      "Een brede richting",
+      "Ja, maximaal drie sectoren met reden"
+     ],
+     "stappen": [
+      "Begin bij de sector die je kent: wat zou jij er anders doen?",
+      "Kies maximaal drie sectoren en onderbouw ze met marktgegevens (14.1)."
+     ]
+    },
+    {
+     "id": "4.3",
+     "titel": "Showstoppers vastleggen",
+     "vraag": "Weet je welke eigenschappen van een bedrijf voor jou onbespreekbaar zijn?",
+     "opties": [
+      "Nee",
+      "Enkele, niet op papier",
+      "Ja, een vaste lijst"
+     ],
+     "stappen": [
+      "Loop de voorbeelden door en duid aan wat voor jou niet kan.",
+      "Zet de lijst als harde filter in je zoekprofiel."
+     ]
+    },
+    {
+     "id": "6.1",
+     "titel": "Vijf Gouden Regels opstellen",
+     "vraag": "Heb je vijf eigen regels waaraan elk bedrijf moet voldoen, concreet en meetbaar?",
+     "opties": [
+      "Nee",
+      "Een voorlopige lijst",
+      "Ja, vijf vaste en meetbare regels"
+     ],
+     "stappen": [
+      "Schrijf tien regels op, elk concreet en meetbaar.",
+      "Breng ze na enkele bedrijfsbezoeken terug tot vijf en leg ze vast."
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Organisatie en team",
+   "vragen": [
+    {
+     "id": "1.2",
+     "titel": "Klankbord en vakmensen verzamelen",
+     "vraag": "Heb je mensen rond je die je plannen kritisch bekijken: een ondernemer, een cijferman of -vrouw en een jurist?",
+     "opties": [
+      "Nee",
+      "Alleen familie of vrienden",
+      "Ja, minstens drie, elk met een duidelijke rol"
+     ],
+     "stappen": [
+      "Lijst je netwerk op en duid aan wie ervaring heeft met overnames, cijfers of recht.",
+      "Vraag drie mensen om mee te kijken en plan een vast overlegmoment."
+     ]
+    },
+    {
+     "id": "9.1",
+     "titel": "Digitale organisatie",
+     "vraag": "Heb je een systeem voor contacten, documenten, taken en back-ups van je zoektocht?",
+     "opties": [
+      "Nee",
+      "Losse mappen en mails",
+      "Ja, alles op één plaats met back-up"
+     ],
+     "stappen": [
+      "Kies één systeem en maak een vaste mappenstructuur per target.",
+      "Voer alle lopende targets in en plan een wekelijkse opkuis."
+     ]
+    },
+    {
+     "id": "10.2",
+     "titel": "Eigen adviesteam samenstellen",
+     "vraag": "Weet je wie jou bijstaat voor cijfers, contracten en onderhandeling, en wat dat kost?",
+     "opties": [
+      "Nee",
+      "Namen, nog geen afspraken",
+      "Ja, met afspraken over rol en prijs"
+     ],
+     "stappen": [
+      "Spreek met twee kandidaten per rol en vraag referenties van vergelijkbare overnames.",
+      "Leg rol, vergoeding en doorlooptijd schriftelijk vast."
+     ]
+    }
+   ]
+  },
+  {
+   "naam": "Zoektocht",
+   "vragen": [
+    {
+     "id": "8.5",
+     "titel": "Pitch klaar en verspreid",
+     "vraag": "Kun je in één zin zeggen welk bedrijf je zoekt, en weet je netwerk dat ook?",
+     "opties": [
+      "Nee",
+      "Ja, maar weinig mensen weten het",
+      "Ja, en minstens twintig mensen weten het"
+     ],
+     "stappen": [
+      "Schrijf je pitch en test ze bij drie mensen.",
+      "Vertel ze aan twintig mensen, onder wie een boekhouder, een advocaat en een verzekeraar."
+     ]
+    },
+    {
+     "id": "11.1",
+     "titel": "Off-market targetlijst",
+     "vraag": "Heb je een lijst van bedrijven die niet te koop staan maar wel bij je passen?",
+     "opties": [
+      "Nee",
+      "Enkele namen",
+      "Ja, minstens tien met een reden"
+     ],
+     "stappen": [
+      "Noteer bedrijven uit je sector en regio die passen in je zoekprofiel.",
+      "Voeg per bedrijf eigenaar, signaal en een gemeenschappelijke kennis toe."
+     ]
+    },
+    {
+     "id": "11.5",
+     "titel": "Op de koffie bij eigenaars",
+     "vraag": "Hoeveel bedrijfseigenaars heb je al persoonlijk gesproken over een mogelijke overname?",
+     "opties": [
+      "Geen",
+      "Een of twee",
+      "Drie of meer"
+     ],
+     "stappen": [
+      "Vraag een kennis om je voor te stellen bij een eigenaar.",
+      "Voer drie gesprekken en noteer wat je leerde over je zoekprofiel."
+     ]
+    }
+   ]
+  }
+ ],
+ "vlaggen": [
+  {
+   "id": "K1",
+   "naam": "Geen eigen middelen",
+   "vraag": "Kun je zelf een bedrag inbrengen zonder je enige woning op het spel te zetten?",
+   "rood": "Nee",
+   "waarom": "Zonder eigen inbreng wordt financiering erg moeilijk",
+   "dan": "Middelen eerst opbouwen of een financierende partner zoeken"
+  },
+  {
+   "id": "K2",
+   "naam": "Partner of gezin staat er niet achter",
+   "vraag": "Staat je partner of gezin achter je plan?",
+   "rood": "Nee",
+   "waarom": "Zorgt voor stress en afhaken onderweg",
+   "dan": "Eerst het gesprek en afspraken, daarna pas zoeken"
+  },
+  {
+   "id": "K3",
+   "naam": "Geen financiële overbrugging",
+   "vraag": "Kun je minstens zes maanden rondkomen zonder inkomen uit het bedrijf?",
+   "rood": "Nee",
+   "waarom": "Je beslist onder geldnood",
+   "dan": "Buffer opbouwen of je job behouden tijdens de zoektocht"
+  },
+  {
+   "id": "K4",
+   "naam": "Betalingsproblemen",
+   "vraag": "Heb je vandaag achterstallige leningen of een negatieve registratie bij de Nationale Bank?",
+   "rood": "Ja",
+   "waarom": "Een bank zal het dossier waarschijnlijk weigeren",
+   "dan": "Eerst regulariseren en dan een bank aftoetsen"
+  },
+  {
+   "id": "K5",
+   "naam": "Zakenpartner zonder afspraken",
+   "vraag": "Koop je samen met iemand zonder dat visie, rollen en exit op papier staan?",
+   "rood": "Ja",
+   "waarom": "Conflict nadat je samen in de deal zit",
+   "dan": "Aandeelhoudersovereenkomst voor het eerste bod"
+  }
+ ]
+}
