@@ -27,7 +27,7 @@ export const POST = route(null, async (d) => {
   if (p.geblokkeerd) return fout('Te veel pogingen. Wacht een kwartier en probeer opnieuw.', 429);
   await p.tel();
   const nr = `SS-${new Date().toISOString().slice(2, 10).replace(/-/g, '')}-${randomBytes(3).toString('hex').toUpperCase()}`;
-  const [r] = await sql('insert into bestellingen (nr,email,voornaam,naam,straat,postcode,gemeente,bedrijf,btw,bedrag) values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10) returning *', [nr, b.email, b.voornaam, b.naam, b.straat, b.postcode, b.gemeente, b.bedrijf, b.btw, PRIJS.cent]);
+  const [r] = await sql('insert into bestellingen (nr,email,voornaam,naam,straat,postcode,gemeente,bedrijf,btw,bedrag,afstand_op) values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10, case when $11 then now() end) returning *', [nr, b.email, b.voornaam, b.naam, b.straat, b.postcode, b.gemeente, b.bedrijf, b.btw, PRIJS.cent, !zakelijk]);
   const s = await site();
   if (mollieKlaar()) {
     try { return ok({ naar: await startBetaling(r, s) }); } catch (e) { console.error(e.message); return fout('De betaling kon niet starten. Probeer het over enkele minuten opnieuw.', 502); }

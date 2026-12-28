@@ -31,7 +31,7 @@ export function ContactFormulier() {
 }
 export function HerroepFormulier() {
   const [s, zet] = useState({}); const [h, zetH] = useState(null);
-  if (s.klaar) return <div className="gelukt" role="status"><h3>Je herroeping is ontvangen</h3><p>We ontvingen ze op {s.klaar} en stuurden een bevestiging naar {h.email}. Je krijgt je geld terug binnen 14 dagen.</p></div>;
+  if (s.klaar) return <div className="gelukt" role="status"><h3>Je herroeping is ontvangen</h3><p>We ontvingen ze op {s.klaar} en stuurden een bevestiging naar {h.email}. Daarin lees je wat er nu gebeurt.</p></div>;
   if (h) return <div className="form"><p><strong>{h.naam}</strong><br />{h.email}<br />{h.nr ? `Bestelnummer ${h.nr}` : 'Geen bestelnummer ingevuld'}</p>{s.fout && <p className="fout" role="alert">{s.fout}</p>}
     <div className="rij"><button className="knop" disabled={s.bezig} onClick={async () => { zet({ bezig: true }); const r = await stuur('herroepen', h); zet(r.ok ? { klaar: r.moment } : { fout: r.fout }); }}>Herroeping bevestigen</button><button className="knop stil" onClick={() => { zetH(null); zet({}); }}>Pas aan</button></div></div>;
   return <form className="form" onSubmit={(e) => { e.preventDefault(); zetH(Object.fromEntries(new FormData(e.currentTarget))); }}>
@@ -49,7 +49,7 @@ export function BestelFormulier({ mollie, prijs, excl }) {
     <label className="veld">Straat en nummer<input name="straat" type="text" autoComplete="street-address" required /></label>
     <div className="twee smal"><label className="veld">Postcode<input name="postcode" type="text" inputMode="numeric" maxLength={4} autoComplete="postal-code" required /></label><label className="veld">Gemeente<input name="gemeente" type="text" autoComplete="address-level2" required /></label></div>
     <label className="vink"><input name="voorwaarden" type="checkbox" required /><span>Ik ga akkoord met de <a href="/voorwaarden" target="_blank">verkoopvoorwaarden</a> en las de <a href="/privacy" target="_blank">privacyverklaring</a>.</span></label>
-    {!zak && <label className="vink"><input name="meteen" type="checkbox" required /><span>Ik wil meteen toegang na mijn betaling, ook al loopt mijn herroepingstermijn van 14 dagen nog.</span></label>}<Val />
+    {!zak && <label className="vink"><input name="meteen" type="checkbox" required /><span>Ik wil meteen toegang en weet dat mijn herroepingsrecht vervalt zodra ik een bestand uit het betaalde pakket download.</span></label>}<Val />
     {s.fout && <p className="fout" role="alert">{s.fout}</p>}
     <button className="knop groot" disabled={s.bezig}>{mollie ? `Bestellen en ${prijs} betalen` : `Bestellen met betalingsverplichting, ${prijs}`}</button>
     <p className="klein">{prijs} incl. 21% btw{zak ? ` (${excl} excl.)` : ''}. {mollie ? 'Je betaalt veilig via Mollie.' : 'Je krijgt de betaalgegevens per mail, binnen één werkdag.'}</p></form>;

@@ -1,0 +1,1579 @@
+[
+{
+"id": "D1",
+"blok": "Boekhouding en financiën",
+"punt": "Interne resultatenrekening van de laatste drie volledige boekjaren",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"02.02.01",
+"02.04.08"
+]
+},
+{
+"id": "D2",
+"blok": "Boekhouding en financiën",
+"punt": "Voorlopige resultatenrekening van het lopende boekjaar",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"02.03.01"
+]
+},
+{
+"id": "D3",
+"blok": "Boekhouding en financiën",
+"punt": "Afschrijvingstabel: wat klopt nog, wat kan of moet weg?",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"03.01.01",
+"03.01.04"
+]
+},
+{
+"id": "D4",
+"blok": "Boekhouding en financiën",
+"punt": "Lopende schulden (leningen, leasings, kaskredieten) met rentevoeten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"04.02.01"
+]
+},
+{
+"id": "D5",
+"blok": "Boekhouding en financiën",
+"punt": "Openstaande klanten, met aanduiding van wie niet meer zal betalen (+90 dagen)",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"03.03.01",
+"03.03.02"
+]
+},
+{
+"id": "D6",
+"blok": "Boekhouding en financiën",
+"punt": "Openstaande leveranciers",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"03.04.01"
+]
+},
+{
+"id": "D7",
+"blok": "Boekhouding en financiën",
+"punt": "Institutionele schulden: RSZ, btw en bedrijfsvoorheffing, met attesten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"08.08.01",
+"09.03.05",
+"10.01.02"
+]
+},
+{
+"id": "D8",
+"blok": "Boekhouding en financiën",
+"punt": "Obligaties, investeringskredieten en business angels",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"04.02.06"
+]
+},
+{
+"id": "D9",
+"blok": "Boekhouding en financiën",
+"punt": "Stand van de rekeningen-courant",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"03.04.04"
+]
+},
+{
+"id": "D10",
+"blok": "Boekhouding en financiën",
+"punt": "Financiële reserves en liquidatiereserves",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"09.01.04",
+"09.02.02"
+]
+},
+{
+"id": "D11",
+"blok": "Boekhouding en financiën",
+"punt": "Overige schulden en beleggingen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"03.04.05",
+"03.01.03"
+]
+},
+{
+"id": "D12",
+"blok": "Boekhouding en financiën",
+"punt": "Verloning van de zaakvoerder(s)",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"02.04.04"
+]
+},
+{
+"id": "D13",
+"blok": "Boekhouding en financiën",
+"punt": "Historische en geraamde financiële staten, met klanten- en leveranciersbalans",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"02.01.01",
+"06.02.02"
+]
+},
+{
+"id": "D14",
+"blok": "Boekhouding en financiën",
+"punt": "Bankafschriften: hoeveel staat er vandaag op de rekeningen?",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"04.01.02"
+]
+},
+{
+"id": "D15",
+"blok": "Boekhouding en financiën",
+"punt": "Bankgaranties en overzicht van borgstellingen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"04.03.03",
+"04.03.04"
+]
+},
+{
+"id": "D16",
+"blok": "Boekhouding en financiën",
+"punt": "Controle van resultatenrekeningen en balansen",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"02.03.03",
+"02.04.01"
+]
+},
+{
+"id": "D17",
+"blok": "Boekhouding en financiën",
+"punt": "Controle van kasstroom en verkoopstatistieken",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"03.05.03",
+"02.03.02"
+]
+},
+{
+"id": "D18",
+"blok": "Boekhouding en financiën",
+"punt": "Controle van de 6-rekeningen: welke kosten zijn hoog? (energie, brandstof, boekhouder, sociaal secretariaat, telecom)",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"02.04.08"
+]
+},
+{
+"id": "D19",
+"blok": "Boekhouding en financiën",
+"punt": "Bevestiging dat alle belastingverplichtingen zijn nageleefd",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"09.03.05",
+"10.01.02",
+"08.08.01"
+]
+},
+{
+"id": "D20",
+"blok": "Boekhouding en financiën",
+"punt": "Omzettrend en prognose voor de sector",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.2",
+"blz": "174-175",
+"irl": [
+"06.01.01"
+]
+},
+{
+"id": "D21",
+"blok": "Businessplan",
+"punt": "Businessplan voor drie jaar: hoe zou de eigenaar omzet en marge verhogen?",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"06.02.02",
+"06.02.03"
+]
+},
+{
+"id": "D22",
+"blok": "Businessplan",
+"punt": "Activiteiten: welke kun je afstoten en welke nieuwe zijn mogelijk?",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"05.01.05",
+"02.04.06"
+]
+},
+{
+"id": "D23",
+"blok": "Businessplan",
+"punt": "Investeringsplan",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"06.02.04"
+]
+},
+{
+"id": "D24",
+"blok": "Businessplan",
+"punt": "Risicoplan",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"00.03.02",
+"06.01.04"
+]
+},
+{
+"id": "D25",
+"blok": "Marketing en sales",
+"punt": "Marketing- en salesplan met budgetten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"05.05.02"
+]
+},
+{
+"id": "D26",
+"blok": "Marketing en sales",
+"punt": "Wat werkt en wat niet, en waarom kopen klanten hier?",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"05.06.01",
+"06.01.03"
+]
+},
+{
+"id": "D27",
+"blok": "Marketing en sales",
+"punt": "Extern bureau, interne marketing en opleidingen",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"05.05.02"
+]
+},
+{
+"id": "D28",
+"blok": "Marketing en sales",
+"punt": "Concurrentieanalyse",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"06.01.02"
+]
+},
+{
+"id": "D29",
+"blok": "Marketing en sales",
+"punt": "Trends en prognoses in de sector",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"06.01.01"
+]
+},
+{
+"id": "D30",
+"blok": "Marketing en sales",
+"punt": "Lijst met potentiële nieuwe klanten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"05.03.03"
+]
+},
+{
+"id": "D31",
+"blok": "Marketing en sales",
+"punt": "Handelsnaam en logo's",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"14.03.01"
+]
+},
+{
+"id": "D32",
+"blok": "Marketing en sales",
+"punt": "Folders, marketingmateriaal en beurzen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"05.05.02"
+]
+},
+{
+"id": "D33",
+"blok": "Marketing en sales",
+"punt": "Domeinnamen, e-mailadressen en telefoonnummers",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"14.01.04",
+"14.03.01"
+]
+},
+{
+"id": "D34",
+"blok": "Marketing en sales",
+"punt": "Prijs- en kortingsstructuur",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"05.04.02",
+"05.04.03"
+]
+},
+{
+"id": "D35",
+"blok": "Marketing en sales",
+"punt": "Verkooprapporten en margeberekening per verkoper",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "175",
+"irl": [
+"05.01.05",
+"05.05.01"
+]
+},
+{
+"id": "D36",
+"blok": "Lopende overeenkomsten",
+"punt": "Bruikleenovereenkomsten (apparatuur)",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"13.01.02",
+"13.01.04"
+]
+},
+{
+"id": "D37",
+"blok": "Lopende overeenkomsten",
+"punt": "Leverancierscontracten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"07.02.03"
+]
+},
+{
+"id": "D38",
+"blok": "Lopende overeenkomsten",
+"punt": "Klantencontracten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"05.02.01",
+"05.02.03"
+]
+},
+{
+"id": "D39",
+"blok": "Lopende overeenkomsten",
+"punt": "Franchiseovereenkomsten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"11.01.03"
+]
+},
+{
+"id": "D40",
+"blok": "Lopende overeenkomsten",
+"punt": "Onderhoudsovereenkomsten en lopende garanties",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"11.01.01",
+"07.03.03"
+]
+},
+{
+"id": "D41",
+"blok": "Lopende overeenkomsten",
+"punt": "Renting en leasing (machines, wagens) met tabellen en afkoopbedrag",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"04.02.03",
+"13.01.04",
+"13.02.02"
+]
+},
+{
+"id": "D42",
+"blok": "Lopende overeenkomsten",
+"punt": "Energieleveranciers",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"12.05.01"
+]
+},
+{
+"id": "D43",
+"blok": "Lopende overeenkomsten",
+"punt": "Brandstofkaarten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"13.02.01"
+]
+},
+{
+"id": "D44",
+"blok": "Lopende overeenkomsten",
+"punt": "Diverse contracten (website, muziek, afvalophaling)",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"07.02.06",
+"11.01.01"
+]
+},
+{
+"id": "D45",
+"blok": "Verzekeringen",
+"punt": "Overzicht van de verzekeringsportefeuille",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"15.01.01"
+]
+},
+{
+"id": "D46",
+"blok": "Verzekeringen",
+"punt": "Betaalde premies",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"15.01.01"
+]
+},
+{
+"id": "D47",
+"blok": "Verzekeringen",
+"punt": "Laatste herziening van de portefeuille",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.4",
+"blz": "176",
+"irl": [
+"15.02.02"
+]
+},
+{
+"id": "D48",
+"blok": "Informatica en systemen",
+"punt": "Graad van automatisering van de administratie",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"02.02.04",
+"14.01.02"
+]
+},
+{
+"id": "D49",
+"blok": "Informatica en systemen",
+"punt": "Kosten van software, websites, onderhoud en cyberbeveiliging",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"14.01.03"
+]
+},
+{
+"id": "D50",
+"blok": "Informatica en systemen",
+"punt": "Dagelijkse software: boekhouding, ERP, CRM, facturatie, VCA, beveiliging",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"14.01.02"
+]
+},
+{
+"id": "D51",
+"blok": "Informatica en systemen",
+"punt": "Camerabewaking, poorten, domotica en toegangscodes",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"14.01.04"
+]
+},
+{
+"id": "D52",
+"blok": "Informatica en systemen",
+"punt": "Financiële rapportering en KPI's",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"06.03.01"
+]
+},
+{
+"id": "D53",
+"blok": "Informatica en systemen",
+"punt": "Eigen software en IT-team",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"14.03.01",
+"14.01.05"
+]
+},
+{
+"id": "D54",
+"blok": "Informatica en systemen",
+"punt": "Abonnementen (Google, sociale media, streaming, opslag, SaaS)",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"14.01.03"
+]
+},
+{
+"id": "D55",
+"blok": "Informatica en systemen",
+"punt": "Overige software en licenties",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"14.01.03"
+]
+},
+{
+"id": "D56",
+"blok": "Informatica en systemen",
+"punt": "Websites: aanpassingen, hosting, ontwerp, contracten, domeinnamen, e-mail",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"14.03.01",
+"14.01.04"
+]
+},
+{
+"id": "D57",
+"blok": "Informatica en systemen",
+"punt": "Kopie van lopende IT- en printcontracten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"14.01.03"
+]
+},
+{
+"id": "D58",
+"blok": "Opleidingen",
+"punt": "Opleidingsbudget",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"08.08.03"
+]
+},
+{
+"id": "D59",
+"blok": "Opleidingen",
+"punt": "Gevolgde opleidingen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"08.08.03"
+]
+},
+{
+"id": "D60",
+"blok": "Opleidingen",
+"punt": "Opleiding in digitalisering en automatisering",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "21.5",
+"blz": "176",
+"irl": [
+"08.08.03"
+]
+},
+{
+"id": "D61",
+"blok": "Reclame en sponsoring",
+"punt": "Lopende sponsorovereenkomsten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "176",
+"irl": [
+"05.05.02"
+]
+},
+{
+"id": "D62",
+"blok": "Reclame en sponsoring",
+"punt": "Reclame-uitgaven",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "176",
+"irl": [
+"05.05.02"
+]
+},
+{
+"id": "D63",
+"blok": "Reclame en sponsoring",
+"punt": "Online uitgaven (sociale media, Google)",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.3",
+"blz": "176",
+"irl": [
+"05.05.02"
+]
+},
+{
+"id": "D64",
+"blok": "Activa en voorraad",
+"punt": "Lijst van materiaal dat wel en niet in de overname zit",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "19.5",
+"blz": "176-177",
+"irl": [
+"01.03.03",
+"13.01.01"
+]
+},
+{
+"id": "D65",
+"blok": "Activa en voorraad",
+"punt": "Materiaal dat niet op de afschrijvingstabel staat (meubelen, computers, machines, wagens)",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "19.5",
+"blz": "176-177",
+"irl": [
+"03.01.02",
+"03.01.04"
+]
+},
+{
+"id": "D66",
+"blok": "Activa en voorraad",
+"punt": "Voorraadlijst, eventueel met telling bij de verkoop",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "19.5",
+"blz": "176-177",
+"irl": [
+"03.02.01",
+"03.02.05"
+]
+},
+{
+"id": "D67",
+"blok": "Activa en voorraad",
+"punt": "Welk deel van de voorraad is verkoopbaar en wat gebeurt er met de rest?",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "19.5",
+"blz": "176-177",
+"irl": [
+"03.02.03"
+]
+},
+{
+"id": "D68",
+"blok": "Huur",
+"punt": "Originele huurovereenkomst met registratie",
+"soort": "Document",
+"geldt": "Gehuurde panden",
+"wp": "21.6",
+"blz": "177",
+"irl": [
+"12.02.01"
+]
+},
+{
+"id": "D69",
+"blok": "Huur",
+"punt": "Hernieuwingsaanvragen en goedkeuringen",
+"soort": "Document",
+"geldt": "Gehuurde panden",
+"wp": "21.6",
+"blz": "177",
+"irl": [
+"12.02.01"
+]
+},
+{
+"id": "D70",
+"blok": "Huur",
+"punt": "Meldingen van wijzigingen (huurprijs, eigenaar)",
+"soort": "Document",
+"geldt": "Gehuurde panden",
+"wp": "21.6",
+"blz": "177",
+"irl": [
+"12.02.01",
+"12.02.03"
+]
+},
+{
+"id": "D71",
+"blok": "Huur",
+"punt": "Bewijs van huurwaarborg",
+"soort": "Document",
+"geldt": "Gehuurde panden",
+"wp": "21.6",
+"blz": "177",
+"irl": [
+"12.02.02"
+]
+},
+{
+"id": "D72",
+"blok": "Vastgoed",
+"punt": "Aankoopakte",
+"soort": "Document",
+"geldt": "Vastgoed in de vennootschap",
+"wp": "21.6",
+"blz": "177",
+"irl": [
+"12.01.02"
+]
+},
+{
+"id": "D73",
+"blok": "Vastgoed",
+"punt": "Schatting door een erkend schatter",
+"soort": "Document",
+"geldt": "Vastgoed in de vennootschap",
+"wp": "21.6",
+"blz": "177",
+"irl": [
+"12.01.04"
+]
+},
+{
+"id": "D74",
+"blok": "Vastgoed",
+"punt": "Opzoekingen door de notaris (stedenbouw)",
+"soort": "Controle",
+"geldt": "Vastgoed in de vennootschap",
+"wp": "21.6",
+"blz": "177",
+"irl": [
+"12.03.02",
+"12.03.03"
+]
+},
+{
+"id": "D75",
+"blok": "Vastgoed",
+"punt": "Energieprestatiecertificaat",
+"soort": "Document",
+"geldt": "Vastgoed in de vennootschap",
+"wp": "21.6",
+"blz": "177",
+"irl": [
+"12.04.04"
+]
+},
+{
+"id": "D76",
+"blok": "Vastgoed",
+"punt": "Diverse keuringen",
+"soort": "Document",
+"geldt": "Vastgoed in de vennootschap",
+"wp": "21.6",
+"blz": "177",
+"irl": [
+"12.04.04",
+"12.04.02"
+]
+},
+{
+"id": "D77",
+"blok": "Keuringen, vergunningen en IP",
+"punt": "Brandblustoestellen en noodverlichting",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.7",
+"blz": "177",
+"irl": [
+"07.04.04"
+]
+},
+{
+"id": "D78",
+"blok": "Keuringen, vergunningen en IP",
+"punt": "Keuring van elektriciteit, gas en verwarming",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.7",
+"blz": "177",
+"irl": [
+"12.04.04",
+"07.04.04"
+]
+},
+{
+"id": "D79",
+"blok": "Keuringen, vergunningen en IP",
+"punt": "Nacht- en uitbatingsvergunningen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.7",
+"blz": "177",
+"irl": [
+"11.03.01"
+]
+},
+{
+"id": "D80",
+"blok": "Keuringen, vergunningen en IP",
+"punt": "Vergunningen douane en accijnzen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.7",
+"blz": "177",
+"irl": [
+"10.03.02"
+]
+},
+{
+"id": "D81",
+"blok": "Keuringen, vergunningen en IP",
+"punt": "FAVV-vergunning en laatste inspectie",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.7",
+"blz": "177",
+"irl": [
+"11.03.01",
+"11.03.02"
+]
+},
+{
+"id": "D82",
+"blok": "Keuringen, vergunningen en IP",
+"punt": "VCA: attesten van werknemers en keuring van materiaal",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.7",
+"blz": "177",
+"irl": [
+"07.03.01"
+]
+},
+{
+"id": "D83",
+"blok": "Keuringen, vergunningen en IP",
+"punt": "Gemeentelijke vergunningen en meldingen (klasse 3, brandweer, VLAREM)",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.7",
+"blz": "177",
+"irl": [
+"12.03.01",
+"11.03.01"
+]
+},
+{
+"id": "D84",
+"blok": "Keuringen, vergunningen en IP",
+"punt": "Octrooien, merken en auteursrechten",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.7",
+"blz": "177",
+"irl": [
+"14.03.01",
+"14.03.02"
+]
+},
+{
+"id": "D85",
+"blok": "Keuringen, vergunningen en IP",
+"punt": "Intellectuele eigendom en eigen software",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.7",
+"blz": "177",
+"irl": [
+"14.03.03",
+"14.03.04"
+]
+},
+{
+"id": "D86",
+"blok": "Milieu",
+"punt": "Milieuattesten en vergunningen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.8",
+"blz": "177",
+"irl": [
+"12.03.01",
+"12.04.01"
+]
+},
+{
+"id": "D87",
+"blok": "Milieu",
+"punt": "Gebruik van water, energie en grondstoffen",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.8",
+"blz": "177",
+"irl": [
+"12.05.01"
+]
+},
+{
+"id": "D88",
+"blok": "Milieu",
+"punt": "Vervuiling en afvalbeheer",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.8",
+"blz": "177",
+"irl": [
+"12.04.01",
+"12.03.04"
+]
+},
+{
+"id": "D89",
+"blok": "Milieu",
+"punt": "Impact op klimaat en koolstofvoetafdruk",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.8",
+"blz": "177",
+"irl": [
+"12.05.03"
+]
+},
+{
+"id": "D90",
+"blok": "Sociale factoren",
+"punt": "Arbeidspraktijken en arbeidsomstandigheden",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.8",
+"blz": "177",
+"irl": [
+"07.04.01",
+"07.04.03"
+]
+},
+{
+"id": "D91",
+"blok": "Sociale factoren",
+"punt": "Impact op de lokale gemeenschap",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.8",
+"blz": "177",
+"irl": [
+"12.03.04"
+]
+},
+{
+"id": "D92",
+"blok": "Sociale factoren",
+"punt": "Productaansprakelijkheid en veiligheid",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.8",
+"blz": "177",
+"irl": [
+"07.03.03"
+]
+},
+{
+"id": "D93",
+"blok": "Sociale factoren",
+"punt": "Bedrijfscultuur en bedrijfsethiek",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "21.8",
+"blz": "177",
+"irl": [
+"08.03.04"
+]
+},
+{
+"id": "D94",
+"blok": "Geschillen en controles",
+"punt": "Lopende geschillen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.9",
+"blz": "177-178",
+"irl": [
+"11.02.01"
+]
+},
+{
+"id": "D95",
+"blok": "Geschillen en controles",
+"punt": "Vroegere geschillen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.9",
+"blz": "177-178",
+"irl": [
+"11.02.02"
+]
+},
+{
+"id": "D96",
+"blok": "Geschillen en controles",
+"punt": "Vroegere controles van btw, belastingen en RSZ",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "21.9",
+"blz": "177-178",
+"irl": [
+"09.03.01",
+"10.02.01",
+"08.07.04"
+]
+},
+{
+"id": "D97",
+"blok": "Contactpersonen",
+"punt": "Vaste advocaat",
+"soort": "Contact",
+"geldt": "Alle",
+"wp": "21.1",
+"blz": "178",
+"irl": [
+"00.01.03",
+"11.02.03"
+]
+},
+{
+"id": "D98",
+"blok": "Contactpersonen",
+"punt": "Boekhoudkantoor",
+"soort": "Contact",
+"geldt": "Alle",
+"wp": "21.1",
+"blz": "178",
+"irl": [
+"00.01.03"
+]
+},
+{
+"id": "D99",
+"blok": "Contactpersonen",
+"punt": "Verzekeringsmakelaar",
+"soort": "Contact",
+"geldt": "Alle",
+"wp": "21.1",
+"blz": "178",
+"irl": [
+"00.01.03"
+]
+},
+{
+"id": "D100",
+"blok": "Contactpersonen",
+"punt": "Bedrijfsrevisor of consultant",
+"soort": "Contact",
+"geldt": "Alle",
+"wp": "21.1",
+"blz": "178",
+"irl": [
+"00.01.03"
+]
+},
+{
+"id": "D101",
+"blok": "Contactpersonen",
+"punt": "Contact voor octrooien en vergunningen",
+"soort": "Contact",
+"geldt": "Alle",
+"wp": "21.1",
+"blz": "178",
+"irl": [
+"00.01.03"
+]
+},
+{
+"id": "D102",
+"blok": "Contactpersonen",
+"punt": "Sociaal secretariaat",
+"soort": "Contact",
+"geldt": "Alle",
+"wp": "21.1",
+"blz": "178",
+"irl": [
+"00.01.03"
+]
+},
+{
+"id": "D103",
+"blok": "Contactpersonen",
+"punt": "Contact voor VCA",
+"soort": "Contact",
+"geldt": "Alle",
+"wp": "21.1",
+"blz": "178",
+"irl": [
+"00.01.03"
+]
+},
+{
+"id": "D104",
+"blok": "Eigendom bij aandelen",
+"punt": "Aandelenregister en UBO-register",
+"soort": "Document",
+"geldt": "Aankoop van aandelen",
+"wp": "21.10",
+"blz": "178",
+"irl": [
+"01.02.01",
+"01.02.03"
+]
+},
+{
+"id": "D105",
+"blok": "Eigendom bij aandelen",
+"punt": "Pand of beslag op aandelen of handelsfonds",
+"soort": "Controle",
+"geldt": "Aankoop van aandelen",
+"wp": "21.10",
+"blz": "178",
+"irl": [
+"01.02.07",
+"04.03.01"
+]
+},
+{
+"id": "D106",
+"blok": "Eigendom bij aandelen",
+"punt": "Wie zijn de eigenaars?",
+"soort": "Controle",
+"geldt": "Aankoop van aandelen",
+"wp": "21.10",
+"blz": "178",
+"irl": [
+"01.02.02"
+]
+},
+{
+"id": "D107",
+"blok": "Attesten bij handelsfonds",
+"punt": "Attest: geen belastingschulden",
+"soort": "Attest",
+"geldt": "Aankoop van handelsfonds",
+"wp": "21.10",
+"blz": "178",
+"irl": [
+"09.03.05"
+]
+},
+{
+"id": "D108",
+"blok": "Attesten bij handelsfonds",
+"punt": "Attest: geen btw-schulden",
+"soort": "Attest",
+"geldt": "Aankoop van handelsfonds",
+"wp": "21.10",
+"blz": "178",
+"irl": [
+"10.01.02"
+]
+},
+{
+"id": "D109",
+"blok": "Attesten bij handelsfonds",
+"punt": "Attest: geen RSZ-schulden voor personeel",
+"soort": "Attest",
+"geldt": "Aankoop van handelsfonds",
+"wp": "21.10",
+"blz": "178",
+"irl": [
+"08.08.01"
+]
+},
+{
+"id": "D110",
+"blok": "Attesten bij handelsfonds",
+"punt": "Attest: geen openstaande sociale bijdragen als zelfstandige",
+"soort": "Attest",
+"geldt": "Aankoop van handelsfonds",
+"wp": "21.10",
+"blz": "178",
+"irl": [
+"08.08.04"
+]
+},
+{
+"id": "D111",
+"blok": "Attesten bij handelsfonds",
+"punt": "Attest: geen schulden bij de Vlaamse Belastingdienst",
+"soort": "Attest",
+"geldt": "Aankoop van handelsfonds",
+"wp": "21.10",
+"blz": "178",
+"irl": [
+"09.03.06"
+]
+},
+{
+"id": "D112",
+"blok": "Personeel",
+"punt": "Organigram: wie rapporteert aan wie?",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.01.02"
+]
+},
+{
+"id": "D113",
+"blok": "Personeel",
+"punt": "Personeelslijst (desnoods zonder achternaam): contract, uren, loon, datum in dienst",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.01.01"
+]
+},
+{
+"id": "D114",
+"blok": "Personeel",
+"punt": "Extralegale voordelen, wagens, tankkaarten en vergoedingen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.04.04",
+"08.04.06"
+]
+},
+{
+"id": "D115",
+"blok": "Personeel",
+"punt": "Algemene bonusregelingen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.04.03"
+]
+},
+{
+"id": "D116",
+"blok": "Personeel",
+"punt": "Bonusregelingen voor sales",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.04.03"
+]
+},
+{
+"id": "D117",
+"blok": "Personeel",
+"punt": "Kopieën van alle arbeidsovereenkomsten, ook van langdurig afwezigen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.03.01"
+]
+},
+{
+"id": "D118",
+"blok": "Personeel",
+"punt": "Dossiers met verwittigingen of disciplinaire maatregelen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.07.02"
+]
+},
+{
+"id": "D119",
+"blok": "Personeel",
+"punt": "Arbeidsconflicten, werkonderbrekingen en vakbondsdossiers",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.07.01",
+"08.07.02"
+]
+},
+{
+"id": "D120",
+"blok": "Personeel",
+"punt": "Loonbeleid en winstdeling",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.04.03"
+]
+},
+{
+"id": "D121",
+"blok": "Personeel",
+"punt": "Tijdelijke werkloosheid, ziekte en andere looncodes",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.01.04"
+]
+},
+{
+"id": "D122",
+"blok": "Personeel",
+"punt": "Bankkaarten op naam van personeel",
+"soort": "Controle",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"04.01.01"
+]
+},
+{
+"id": "D123",
+"blok": "Personeel",
+"punt": "Speciale privileges (thuiswerk, internet, abonnementen)",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.03.04"
+]
+},
+{
+"id": "D124",
+"blok": "Personeel",
+"punt": "Bijzondere statuten: freelancers, managementvennootschappen, onbezoldigde medewerkers",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "22.1",
+"blz": "181",
+"irl": [
+"08.06.01",
+"08.06.02"
+]
+},
+{
+"id": "D125",
+"blok": "Sleutelpersonen",
+"punt": "Overzicht van sleutelpersonen",
+"soort": "Document",
+"geldt": "Alle",
+"wp": "22.2",
+"blz": "181",
+"irl": [
+"08.02.01"
+]
+},
+{
+"id": "D126",
+"blok": "Sleutelpersonen",
+"punt": "Wie zal er vertrekken als de overname bekend wordt?",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "22.2",
+"blz": "181",
+"irl": [
+"08.02.02",
+"08.02.03"
+]
+},
+{
+"id": "D127",
+"blok": "Sleutelpersonen",
+"punt": "Wie kan voor zichzelf beginnen en schade veroorzaken?",
+"soort": "Vraag",
+"geldt": "Alle",
+"wp": "22.2",
+"blz": "181",
+"irl": [
+"08.02.02",
+"08.03.01"
+]
+}
+]

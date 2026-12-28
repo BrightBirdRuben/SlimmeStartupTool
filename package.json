@@ -1,11 +1,18 @@
 {
   "name": "slimme-startup-tool",
-  "version": "0.3.0",
+  "version": "0.9.0",
   "private": true,
-  "engines": { "node": ">=22" },
-  "scripts": { "dev": "next dev", "build": "next build", "start": "next start" },
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
   "dependencies": {
     "@fontsource-variable/instrument-sans": "^5.2.0",
+    "docx": "^9.7.1",
     "next": "16.5.3",
     "pg": "8.23.1",
     "react": "19.3.1",

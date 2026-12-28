@@ -5,6 +5,7 @@ import NieuwBedrijf from '@/components/NieuwBedrijf';
 import { eisGebruiker } from '@/lib/auth';
 import { leesBedrijven, leesDeadlines, leesProfiel, leesVoortgang } from '@/lib/lees';
 import { FASES, PROFIEL, STATUS, bereken, code, perId, vanFase, werkpunten } from '@/lib/inhoud';
+import { TVLAGGEN, oordeel } from '@/lib/vlaggen';
 import { targetscore } from '@/lib/targetscore';
 import { datum, getal } from '@/lib/toon';
 export const metadata = { title: 'Mijn ruimte' };
@@ -33,6 +34,8 @@ export default async function Pagina() {
   const volgende = [1, 2, 3].flatMap(vanFase).find((w) => !af(w, koper)) || (verst && T.find((w) => !af(w, verst.r)));
   const vq = volgende?.niveau === 'T' ? `?bedrijf=${verst.code}` : '';
   const beste = alle.map((b) => ({ code: b.code, t: targetscore(b.punten) })).filter((b) => b.t.volledig).sort((a, b) => b.t.score - a.t.score)[0];
+
+  const zonder = lopend.filter((b) => oordeel(TVLAGGEN, b.vlaggen).zonder.length).map((b) => b.code);
 
   return (<><Kop />
     <section className="held"><div className="vol">
@@ -79,13 +82,15 @@ export default async function Pagina() {
       </tbody></table></div> : <p className="intro">Je hebt nog geen deadlines. Zet een datum bij een werkpunt en het verschijnt hier.</p>}
     </section>
 
-    <section className="deel"><h2>Je tools</h2><div className="tools">
+    <section className="deel" id="tools"><h2>Je tools</h2><div className="tools">
+      <Link href="/zoektool" className="t-munt"><h3>Zoektool</h3><p>Vind bedrijven die bij je passen, met codes, zoekplekken, een longlist en brieven voor eigenaars.</p></Link>
       <Link href="/profiel" className="t-blauw"><h3>Zoekbereik</h3><p>Bereken tot welke dealwaarde je kunt zoeken met jouw eigen inbreng.</p></Link>
       <Link href="/bedrijven" className="t-turkoois"><h3>Targetscore</h3><p>{beste ? `${beste.code} staat bovenaan met ${getal(beste.t.score)} op 100.` : 'Vergelijk bedrijven op 100 punten, met de cheatcodes en je Gouden Regels.'}</p></Link>
       <Link href="/fase/1" className="t-munt"><h3>Werkpunten</h3><p>140 vragen met aanpak, bewijsstuk, valkuil, status en deadline.</p></Link>
-      <div><h3>Due-diligencelijst</h3><p>127 controlepunten om na te kijken voor je tekent.</p><em>In voorbereiding</em></div>
-      <div><h3>Rode vlaggen</h3><p>15 signalen die een deal moeten stoppen of bijsturen.</p><em>In voorbereiding</em></div>
-      <div><h3>Waarde en deal pie</h3><p>Reken een prijs na en verdeel de financiering.</p><em>In voorbereiding</em></div>
+      <Link href="/due-diligence" className="t-blauw"><h3>Due diligence</h3><p>127 controlepunten per bedrijf, met documentenlijst (IRL) en dataroommappen.</p></Link>
+      <Link href="/rode-vlaggen" className="t-turkoois"><h3>Rode vlaggen</h3><p>{zonder.length ? `${zonder.join(', ')}: rode vlag zonder aanpak.` : '15 signalen die een deal kunnen doen mislukken, met een aanpak per vlag.'}</p></Link>
+      <Link href="/deal-pie" className="t-munt"><h3>Waarde en deal pie</h3><p>Bereken de waarde, speel met de financiering en maak een voorstel voor de verkoper.</p></Link>
+      <Link href="/90-dagen" className="t-blauw"><h3>90-dagenplan</h3><p>Weet na de closing elke week wat je moet doen, met datums, prioriteiten en een weekpols.</p></Link>
     </div></section>
   </main></>);
 }

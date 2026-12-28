@@ -1,6 +1,6 @@
-# slimmestartup.be: website en persoonlijke ruimte (versie 0.3)
+# slimmestartup.be: website en persoonlijke ruimte (versie 0.9)
 
-## Online zetten (vanaf 0.1 of 0.2)
+## Online zetten (vanaf een oudere versie)
 
 1. Upload de volledige inhoud van deze map naar dezelfde GitHub-repository. Bestaande bestanden worden overschreven.
 2. Voeg in Vercel deze variabelen toe, als ze er nog niet staan (Production en Preview): `BREVO_API_KEY` en `SENDER_EMAIL`.
@@ -25,7 +25,7 @@ Zonder Brevo werken de formulieren niet. Zonder Mollie krijg je een mail per bes
 ## Pagina's
 
 Openbaar: `/`, `/zo-werkt-het`, `/koperscan`, `/gratis-boek`, `/volledige-toegang`, `/bestellen`, `/over-ruben`, `/contact`, `/voorwaarden`, `/privacy`, `/herroepen`.
-Achter de aanmelding: `/mijn-ruimte`, `/fase`, `/bedrijven`, `/profiel`. Alleen voor jou: `/beheer`.
+Achter de aanmelding: `/mijn-ruimte`, `/fase`, `/bedrijven`, `/zoektool`, `/rode-vlaggen`, `/deal-pie`, `/90-dagen`, `/due-diligence`, `/profiel`. Alleen voor jou: `/beheer`.
 
 
 ## Wat de tool bewaart
@@ -34,7 +34,7 @@ Boekaanvragen (30 dagen), bestellingen met factuurgegevens, e-mailadres, einddat
 
 ## Bestanden voor klanten
 
-In de map `private`: boek, werkboek (Word en PDF), mappenstructuur en targetwerkboek. Vervang een bestand door een nieuwe versie met dezelfde naam. Ze zijn alleen te downloaden met een geldige toegang. Hou de repository daarom privé.
+In de map `private`: boek, werkboek (Word en PDF), mappenstructuur, targetwerkboek, controlelijst, IRL en dataroommappen. Vervang een bestand door een nieuwe versie met dezelfde naam. Ze zijn alleen te downloaden met een geldige toegang. Hou de repository daarom privé.
 
 ## Aanpassen
 
