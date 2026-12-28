@@ -37,6 +37,7 @@ export default async function Pagina() {
 
     <section className="deel"><h2>4. Volg je zoektocht op</h2><p className="intro" style={{ marginBottom: 14 }}>Vul elke week vier aantallen in. Dan zie je waar je zoektocht vastloopt.</p>
       <Weekteller weken0={z.weken} tempo0={z.tempo} vandaag={vandaag} heeftBedrijf={bedrijven.length > 0} vast={!u.toegang} /></section>
+    <section className="deel"><h2>Kom je niet verder?</h2><p className="intro">Master M&amp;A kan met je meezoeken en eigenaars discreet aanspreken. Je koperprofiel is dan al ingevuld.</p><p style={{ marginTop: 14 }}><a className="knop stil" href="/expert">Zoek samen met een expert</a></p></section>
     <p className="klein" style={{ marginTop: 32, maxWidth: '75ch' }}>De tool zoekt zelf geen bedrijven en bewaart geen namen, alleen je aantallen per week. De methode staat in etappe 8 en 11 van je boek (blz. 65 tot 69 en 91 tot 98). Codes volgens NACE-BEL 2025.</p>
   </main></>);
 }

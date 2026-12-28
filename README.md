@@ -1,4 +1,4 @@
-# slimmestartup.be: website en persoonlijke ruimte (versie 0.9)
+# slimmestartup.be: website en persoonlijke ruimte (versie 0.12)
 
 ## Online zetten (vanaf een oudere versie)
 
@@ -16,6 +16,7 @@ De database past zich bij het eerste gebruik zelf aan. Scores, deadlines en bedr
 | `ADMIN_PASSWORD` | Aanmelden op `/beheer`, minstens 12 tekens |
 | `BREVO_API_KEY` | API-sleutel van Brevo, begint met `xkeysib-` |
 | `SENDER_EMAIL` | Afzender van de mails, op een domein dat in Brevo geverifieerd is |
+| `GA_ID` | Optioneel: meet-ID van Google Analytics (`G-...`). Zonder deze variabele is er geen meting en geen cookiemelding. Na een wijziging opnieuw deployen |
 | `NOTIFY_EMAIL` | Optioneel: waar bestellingen en vragen aankomen. Standaard deruyck@masterma.be |
 | `BREVO_BOOK_LIST_ID`, `BREVO_NEWSLETTER_LIST_ID`, `BREVO_CUSTOMER_LIST_ID` | Optioneel: nummers van je lijsten in Brevo |
 | `MOLLIE_API_KEY` | Later. Zodra ze er staat, betaalt de klant online en krijgt hij automatisch toegang |

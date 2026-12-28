@@ -1,13 +1,14 @@
 'use client';
 import { useState } from 'react';
 import { stuur } from '@/lib/stuur';
+import { tel } from '@/lib/meet';
 const Val = () => <div className="val" aria-hidden="true"><label>Website<input name="website" tabIndex={-1} autoComplete="off" /></label></div>;
 
 export function BoekFormulier({ scan, knop = 'Stuur mij het boek' }) {
   const [s, zet] = useState({});
   if (s.klaar) return <div className="gelukt" role="status"><h3>Kijk in je mailbox</h3><p>We stuurden een mail naar {s.klaar}. Klik op de knop in die mail om {scan ? 'je resultaat te bewaren en ' : ''}het boek te downloaden. Niets gekregen? Kijk ook bij ongewenste mail.</p></div>;
   return <form className="form" onSubmit={async (e) => { e.preventDefault(); const f = new FormData(e.currentTarget); zet({ bezig: true });
-    const r = await stuur('boek', { voornaam: f.get('voornaam'), email: f.get('email'), nieuwsbrief: f.get('nieuwsbrief') === 'on', website: f.get('website'), scan }); zet(r.ok ? { klaar: f.get('email') } : { fout: r.fout }); }}>
+    const r = await stuur('boek', { voornaam: f.get('voornaam'), email: f.get('email'), nieuwsbrief: f.get('nieuwsbrief') === 'on', website: f.get('website'), scan }); if (r.ok) tel(scan ? 'scan_aangevraagd' : 'boek_aangevraagd'); zet(r.ok ? { klaar: f.get('email') } : { fout: r.fout }); }}>
     <label className="veld">Voornaam<input name="voornaam" type="text" autoComplete="given-name" maxLength={60} required /></label>
     <label className="veld">E-mailadres<input name="email" type="email" autoComplete="email" required /></label>
     <label className="vink"><input name="nieuwsbrief" type="checkbox" /><span>Stuur mij ook de nieuwsbrief met tips over overnames. Dit is niet nodig om het boek te krijgen.</span></label><Val />
@@ -24,7 +25,7 @@ export function BoekDownload({ token }) {
 export function ContactFormulier() {
   const [s, zet] = useState({});
   if (s.klaar) return <div className="gelukt" role="status"><h3>Je vraag is verstuurd</h3><p>Je krijgt een antwoord op het e-mailadres dat je opgaf.</p></div>;
-  return <form className="form" onSubmit={async (e) => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.currentTarget)); zet({ bezig: true }); const r = await stuur('contact', f); zet(r.ok ? { klaar: true } : { fout: r.fout }); }}>
+  return <form className="form" onSubmit={async (e) => { e.preventDefault(); const f = Object.fromEntries(new FormData(e.currentTarget)); zet({ bezig: true }); const r = await stuur('contact', f); if (r.ok) tel('contact_verstuurd'); zet(r.ok ? { klaar: true } : { fout: r.fout }); }}>
     <label className="veld">Naam<input name="naam" type="text" autoComplete="name" required /></label><label className="veld">E-mailadres<input name="email" type="email" autoComplete="email" required /></label>
     <label className="veld">Je vraag<textarea name="bericht" rows={6} maxLength={4000} required /></label><p className="klein">Vermeld geen namen of cijfers van een bedrijf dat je wilt kopen.</p><Val />
     {s.fout && <p className="fout" role="alert">{s.fout}</p>}<button className="knop" disabled={s.bezig}>Verstuur je vraag</button></form>;
@@ -41,7 +42,7 @@ export function HerroepFormulier() {
 export function BestelFormulier({ mollie, prijs, excl }) {
   const [s, zet] = useState({}); const [soort, zetSoort] = useState('particulier'); const zak = soort === 'onderneming';
   return <form className="form breedform" onSubmit={async (e) => { e.preventDefault(); const f = new FormData(e.currentTarget); zet({ bezig: true });
-    const r = await stuur('bestelling', { ...Object.fromEntries(f), soort, voorwaarden: f.get('voorwaarden') === 'on', meteen: f.get('meteen') === 'on' }); if (r.ok) window.location.href = r.naar; else zet({ fout: r.fout }); }}>
+    const r = await stuur('bestelling', { ...Object.fromEntries(f), soort, voorwaarden: f.get('voorwaarden') === 'on', meteen: f.get('meteen') === 'on' }); if (r.ok) { tel('bestelling_geplaatst'); window.location.href = r.naar; } else zet({ fout: r.fout }); }}>
     <fieldset><legend>Ik koop als</legend><div className="opties">{[['particulier', 'Particulier'], ['onderneming', 'Onderneming']].map(([v, t]) => <label key={v}><input type="radio" name="soort" value={v} checked={soort === v} onChange={() => zetSoort(v)} />{t}</label>)}</div></fieldset>
     <div className="twee"><label className="veld">Voornaam<input name="voornaam" type="text" autoComplete="given-name" required /></label><label className="veld">Naam<input name="naam" type="text" autoComplete="family-name" required /></label></div>
     <label className="veld">E-mailadres<input name="email" type="email" autoComplete="email" required /></label><p className="klein onder">Met dit adres meld je je later aan.</p>

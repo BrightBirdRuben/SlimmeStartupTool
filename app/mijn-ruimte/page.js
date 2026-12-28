@@ -3,7 +3,8 @@ import Kop from '@/components/Kop';
 import Halte from '@/components/Haltes';
 import NieuwBedrijf from '@/components/NieuwBedrijf';
 import { eisGebruiker } from '@/lib/auth';
-import { leesBedrijven, leesDeadlines, leesProfiel, leesVoortgang } from '@/lib/lees';
+import Startplan from '@/components/Startplan';
+import { leesBedrijven, leesDeadlines, leesProfiel, leesStart14, leesVoortgang } from '@/lib/lees';
 import { FASES, PROFIEL, STATUS, bereken, code, perId, vanFase, werkpunten } from '@/lib/inhoud';
 import { TVLAGGEN, oordeel } from '@/lib/vlaggen';
 import { targetscore } from '@/lib/targetscore';
@@ -22,7 +23,7 @@ const download = (b) => `/api/download?bestand=${b}`;
 
 export default async function Pagina() {
   const u = await eisGebruiker();
-  const [koper, alle, deadlines, profiel] = await Promise.all([leesVoortgang(u.id), leesBedrijven(u.id), leesDeadlines(u.id), leesProfiel(u.id)]);
+  const [koper, alle, deadlines, profiel, start14] = await Promise.all([leesVoortgang(u.id), leesBedrijven(u.id), leesDeadlines(u.id), leesProfiel(u.id), leesStart14(u.id)]);
   const lopend = alle.filter((b) => b.status === 'actief' || b.status === 'gekocht');
   const takken = await Promise.all(lopend.map(async (b) => ({ ...b, r: await leesVoortgang(u.id, b.id) })));
   const beantwoord = PROFIEL.filter((v) => profiel[v.id]?.length).length;
@@ -52,6 +53,7 @@ export default async function Pagina() {
     </div></section>
     <main className="vol">
     {!u.toegang && <p className="let"><strong>Je toegang is afgelopen op {datum(u.toegang_tot)}.</strong> Je kunt alles nog bekijken en je gegevens downloaden via je profiel. Verlengen? Mail deruyck@masterma.be.</p>}
+    {u.toegang && <Startplan start={start14} />}
     <h2 className="eerste">Je route</h2>
     <p className="intro">De eerste drie fasen gaan over jou. Daarna krijgt elk bedrijf dat je onderzoekt een eigen lijn.</p>
     <section className="route" aria-label="Voortgang per fase">
@@ -63,7 +65,7 @@ export default async function Pagina() {
       </div>
     </section>
 
-    <section className="deel boekvak"><img src="/omslag.jpg" alt="Omslag van het boek Slimme Startup door Overname" width="496" height="702" />
+    <section className="deel boekvak" id="downloads"><img src="/omslag.jpg" alt="Omslag van het boek Slimme Startup door Overname" width="496" height="702" />
       <div><h2>Download hier je boek en werkboek</h2>
         {u.toegang ? <ul className="downloads">
           <li><div><strong>Het volledige boek</strong><p>25 etappes, 212 bladzijden. De tool verwijst bij elk werkpunt naar de juiste bladzijde.</p></div><a className="knop" href={download('boek')}>Download boek (PDF)</a></li>

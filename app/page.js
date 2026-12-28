@@ -4,6 +4,8 @@ import Etappeprofiel from '@/components/Etappeprofiel';
 import Aanbod from '@/components/Aanbod';
 import { Zoekbereik } from '@/components/Profiel';
 import { BoekFormulier } from '@/components/Formulieren';
+import ToolToon from '@/components/ToolToon';
+import { START14 } from '@/lib/start14';
 import { CHEATCODES, VRAGEN } from '@/lib/site';
 export const metadata = { alternates: { canonical: '/' } };
 export default function Home() {
@@ -22,9 +24,14 @@ export default function Home() {
     <section className="blokje"><div className="vol"><h2>Je eigen ruimte houdt de route bij</h2><p className="intro">Elk werkpunt krijgt een score, een status en een deadline. Je ziet meteen wat nu aan de beurt is en welk bedrijf het best scoort.</p>
       <figure className="venster"><img src="/voorbeeld-ruimte.jpg" alt="De persoonlijke ruimte met een voortgangsring van 26%, balken per onderdeel en de route in acht fasen" width="1280" height="790" loading="lazy" /><figcaption>Voorbeeld met testgegevens</figcaption></figure></div></section>
 
+    <section className="blokje vlak" id="tools"><div className="vol"><h2>Vijf tools die met je meewerken</h2><p className="intro">Ze zitten allemaal in de volledige toegang. Kijk hoe ze werken.</p><ToolToon /></div></section>
+
+    <section className="blokje"><div className="vol kolommen"><div><h2>Je eerste 14 dagen liggen klaar</h2><p className="intro">Elke dag één stap van 10 tot 30 minuten. Na twee weken heb je een zoekprofiel, een longlist en een eerste bedrijf onderzocht.</p><p style={{ marginTop: 20 }}><Link href="/volledige-toegang">Bekijk wat je krijgt</Link></p></div>
+      <ol className="codes">{START14.map((s) => <li key={s.titel}>{s.titel}</li>)}</ol></div></section>
+
     <section className="blokje"><div className="vol"><h2>Begin gratis, ga dieper als je er klaar voor bent</h2><Aanbod /></div></section>
 
-    <section className="blokje vlak"><div className="vol kolommen"><div><h2>Van iemand die zelf bedrijven kocht</h2></div><div className="tekst"><p>Ruben De Ruyck kocht zelf bedrijven, ook uit faillissement, en begeleidt al meer dan 15 jaar overdrachten bij kmo’s. Zijn motto uit het boek: “Je mist beter vijf goeie deals dan dat je één slecht bedrijf koopt.”</p><p><Link href="/over-ruben">Lees meer over Ruben</Link></p></div></div></section>
+    <section className="blokje vlak"><div className="vol kolommen"><div><h2>Van iemand die zelf bedrijven kocht</h2></div><div className="tekst"><p>Ruben De Ruyck kocht zelf bedrijven, ook uit faillissement, en begeleidt al meer dan 15 jaar overdrachten bij kmo’s. Zijn motto uit het boek: “Je mist beter vijf goeie deals dan dat je één slecht bedrijf koopt.”</p><p><Link href="/master">Lees meer over Ruben en Master M&amp;A</Link></p></div></div></section>
 
     <section className="blokje"><div className="vol kolommen"><h2>Vragen die kopers stellen</h2><div className="vragen">{VRAGEN.map(([v, a]) => <details key={v}><summary>{v}</summary><p>{a}</p></details>)}</div></div></section>
 
