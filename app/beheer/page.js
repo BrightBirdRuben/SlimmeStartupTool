@@ -1,7 +1,7 @@
 import Voordeur from '@/components/Voordeur';
 import Aanmelden from '@/components/Aanmelden';
 import Beheer, { BeheerAfmelden } from '@/components/Beheer';
-import { mollieKlaar, vervallen } from '@/lib/bestelling';
+import { mollieStand, vervallen } from '@/lib/bestelling';
 import { mailKlaar } from '@/lib/mail';
 import { isBeheer } from '@/lib/auth';
 import { heeftDatabase, sql } from '@/lib/db';
@@ -25,13 +25,13 @@ export default async function Pagina() {
       from gebruikers g order by g.aangemaakt desc`, [werkpunten.length]),
     sql(`select id, nr, voornaam, naam, email, bedrijf, btw, straat, postcode, gemeente, bedrag, status, (aangemaakt ${DAG}::text as datum, factuur_op is not null as gefactureerd,
       (herroepen_op ${DAG}::text as herroepen, ((herroepen_op ${DAG} + 14)::text as terug_voor, terugbetaald_op is not null as terugbetaald, afgewezen_op is not null as afgewezen, aangemaakt, herroepen_op, afstand_op, eerste_download from bestellingen order by aangemaakt desc limit 500`),
-    sql(`select (select coalesce(sum(bedrag),0)::int from bestellingen where status='betaald' and terugbetaald_op is null and date_trunc('month', betaald_op at time zone 'Europe/Brussels') = date_trunc('month', now() at time zone 'Europe/Brussels')) as omzet,
-      (select count(*)::int from bestellingen where status='open') as open,
-      (select count(*)::int from bestellingen where status='betaald' and factuur_op is null) as factuur,
-      (select count(*)::int from bestellingen where herroepen_op is not null and status='betaald' and terugbetaald_op is null and afgewezen_op is null) as herroepen,
+    sql(`select (select coalesce(sum(bedrag),0)::int from bestellingen where status='betaald' and nr not like 'TEST-%' and terugbetaald_op is null and date_trunc('month', betaald_op at time zone 'Europe/Brussels') = date_trunc('month', now() at time zone 'Europe/Brussels')) as omzet,
+      (select count(*)::int from bestellingen where status='open' and nr not like 'TEST-%') as open,
+      (select count(*)::int from bestellingen where status='betaald' and nr not like 'TEST-%' and factuur_op is null) as factuur,
+      (select count(*)::int from bestellingen where herroepen_op is not null and nr not like 'TEST-%' and status='betaald' and terugbetaald_op is null and afgewezen_op is null) as herroepen,
       (select count(distinct email)::int from boekaanvragen where verloopt > now()) as boek,
       (select count(distinct email)::int from boekaanvragen where verloopt > now() and bevestigd) as boek_ok`),
   ]);
   return <main className="vol"><div className="rij uiteen"><h1>Beheer</h1><BeheerAfmelden /></div><p className="intro">Je ziet wie toegang heeft en hoever iemand staat. Scores, deadlines, codes en antwoorden van klanten blijven verborgen.</p>
-    <Beheer klanten={klanten} bestellingen={bestellingen.map(({ aangemaakt, herroepen_op, afstand_op, eerste_download, ...b }) => ({ ...b, vervallen: herroepen_op ? vervallen({ ...b, aangemaakt, herroepen_op, afstand_op, eerste_download }) : null }))} cijfers={cijfers} mollie={mollieKlaar()} mail={mailKlaar()} /></main>;
+    <Beheer klanten={klanten} bestellingen={bestellingen.map(({ aangemaakt, herroepen_op, afstand_op, eerste_download, ...b }) => ({ ...b, vervallen: herroepen_op ? vervallen({ ...b, aangemaakt, herroepen_op, afstand_op, eerste_download }) : null }))} cijfers={cijfers} mollie={mollieStand()} mail={mailKlaar()} /></main>;
 }

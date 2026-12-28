@@ -37,6 +37,7 @@ export const POST = route('beheer', async (d) => {
       select 1 from b`, [d.id]);
     return r.length ? ok() : fout('Deze bestelling is niet herroepen of al terugbetaald.');
   }
+  if (d.actie === 'wistest') { if (UUID.test(String(d.id))) await sql("delete from bestellingen where id=$1 and nr like 'TEST-%'", [d.id]); return ok(); }
   if (d.actie === 'betaald' || d.actie === 'annuleer') {
     if (!UUID.test(String(d.id))) return fout('Deze bestelling bestaat niet.', 404);
     if (d.actie === 'annuleer') { await sql("update bestellingen set status='geannuleerd' where id=$1 and status='open'", [d.id]); return ok(); }

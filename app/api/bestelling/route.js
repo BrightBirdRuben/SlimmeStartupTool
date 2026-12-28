@@ -3,7 +3,7 @@ import { route, ok, fout, site } from '@/lib/api';
 import { sql } from '@/lib/db';
 import { teVeelPogingen } from '@/lib/auth';
 import { mailBestellingIntern, mailBestellingKlant, mailKlaar } from '@/lib/mail';
-import { mollieKlaar, startBetaling } from '@/lib/bestelling';
+import { TEST, betaalwijze, startBetaling } from '@/lib/bestelling';
 import { PRIJS, VERKOPER } from '@/lib/bedrijf';
 
 const kort = (x, n) => String(x ?? '').replace(/\s+/g, ' ').trim().slice(0, n);
@@ -26,10 +26,10 @@ export const POST = route(null, async (d) => {
   const p = await teVeelPogingen('bestel:' + b.email);
   if (p.geblokkeerd) return fout('Te veel pogingen. Wacht een kwartier en probeer opnieuw.', 429);
   await p.tel();
-  const nr = `SS-${new Date().toISOString().slice(2, 10).replace(/-/g, '')}-${randomBytes(3).toString('hex').toUpperCase()}`;
+  const via = await betaalwijze(), nr = `${via === 'test' ? TEST : 'SS-'}${new Date().toISOString().slice(2, 10).replace(/-/g, '')}-${randomBytes(3).toString('hex').toUpperCase()}`;
   const [r] = await sql('insert into bestellingen (nr,email,voornaam,naam,straat,postcode,gemeente,bedrijf,btw,bedrag,afstand_op) values ($1,$2,$3,$4,$5,$6,$7,$8,$9,$10, case when $11 then now() end) returning *', [nr, b.email, b.voornaam, b.naam, b.straat, b.postcode, b.gemeente, b.bedrijf, b.btw, PRIJS.cent, !zakelijk]);
   const s = await site();
-  if (mollieKlaar()) {
+  if (via) {
     try { return ok({ naar: await startBetaling(r, s) }); } catch (e) { console.error(e.message); return fout('De betaling kon niet starten. Probeer het over enkele minuten opnieuw.', 502); }
   }
   if (!(await mailBestellingIntern(r, s, false))) { await sql('delete from bestellingen where id=$1', [r.id]); return fout(`Je bestelling kon niet vertrekken. Mail naar ${VERKOPER.email}.`, 502); }
